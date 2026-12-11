@@ -3,7 +3,7 @@
 # Hi, I'm W. A. Buddhika Sankalpa 👋
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3200&pause=1100&color=58C4F6&center=true&vCenter=true&width=700&lines=Electronics+%26+Computer+Science+Undergraduate;Building+for+the+web+and+the+physical+world;Exploring+IoT%2C+Cloud%2C+ML+%26+Security"
+  src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3200&pause=1100&color=58C4F6&center=true&vCenter=true&width=700&lines=Electronics+%26+Computer+Science+Undergraduate;Building+for+the+web+and+the+physical+world;Exploring+IoT%2C+Cloud%2C+DevOps%2C+ML+%26+Security"
   alt="Typing animation introducing Buddhika Sankalpa"
 />
 
@@ -31,11 +31,12 @@ My interests span web development, embedded systems, and machine learning. I enj
 - 💻 Building web applications and practical digital tools
 - 🔌 Exploring connected devices and embedded systems
 - ☁️ Practising with AWS and cloud infrastructure
+- ⚙️ Working with containers, CI/CD, infrastructure as code, and automation
 - 🤝 Coordinating technical and creative work through university events
 
 ## Technologies I work with
 
-I use these languages and tools to build web applications, explore intelligent systems, and work with electronics.
+I use these languages and tools to build web applications, automate software delivery, explore intelligent systems, and work with electronics.
 
 ### 💻 Programming languages
 
@@ -63,9 +64,18 @@ I use these languages and tools to build web applications, explore intelligent s
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=173327)
 
-### ☁️ Cloud & development tools
+### ☁️ Cloud & DevOps
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=FF9900)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
+
+### 🛠️ Development tools
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-30363D?style=flat-square&logo=github&logoColor=white)
 ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
@@ -179,10 +189,8 @@ GCE Advanced Level, Physical Science
   <a href="https://wa.me/94717309230">WhatsApp</a>
 </p>
 
-<p>Open to collaborating on web, IoT, and cloud projects.</p>
+<p>Open to collaborating on web, IoT, cloud, and DevOps projects.</p>
 
 <sub>Curious mind. Ideas made real.</sub>
-
-</div>
 
 </div>
